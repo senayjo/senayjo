@@ -1,0 +1,21 @@
+borough,neighborhood,property_type,sale_price,list_price,sale_date,bedrooms,bathrooms,square_feet,year_built,days_on_market,monthly_hoa,property_taxes
+Manhattan,Upper East Side,Condo,1850000,1895000,2024-03-15,2,2,1350,1965,42,980,21250
+Manhattan,Harlem,Co-op,825000,850000,2024-06-10,3,2,1600,1928,55,620,13800
+Manhattan,Financial District,Condo,1425000,1499000,2024-01-26,1,1.5,975,2005,34,1120,18400
+Brooklyn,Williamsburg,Townhouse,2175000,2199000,2024-05-18,4,3.5,2650,1890,28,0,16650
+Brooklyn,Park Slope,Condo,1280000,1325000,2024-02-19,2,2,1250,2007,31,780,14500
+Brooklyn,Bedford-Stuyvesant,Multi-Family,1650000,1695000,2024-07-08,6,4,3100,1912,64,0,18700
+Queens,Astoria,Co-op,675000,699000,2024-04-22,2,1,900,1950,46,540,8800
+Queens,Long Island City,Condo,990000,1045000,2024-08-12,1,1,820,2015,72,860,10950
+Queens,Forest Hills,Single Family,1125000,1150000,2024-09-05,4,2.5,2150,1935,63,0,12600
+Bronx,Riverdale,Co-op,540000,559000,2024-03-03,3,2,1400,1962,52,450,7200
+Bronx,South Bronx,Multi-Family,875000,910000,2024-06-30,5,3,2800,1925,77,0,9800
+Staten Island,St. George,Single Family,695000,725000,2024-02-28,3,2.5,1850,1988,48,0,6300
+Staten Island,Todt Hill,Single Family,925000,959000,2024-05-02,4,3,2450,1975,36,0,8400
+Manhattan,SoHo,Loft,2320000,2399000,2024-07-21,2,2,1800,1910,68,1250,25800
+Manhattan,Midtown East,Condo,1550000,1585000,2024-10-11,2,2,1180,1983,39,1025,21200
+Brooklyn,Brooklyn Heights,Co-op,960000,985000,2024-01-09,2,1.5,1100,1945,27,690,11800
+Brooklyn,Bushwick,Condo,725000,749000,2024-09-28,1,1,780,2018,81,520,8900
+Queens,Bayside,Single Family,985000,999000,2024-04-08,3,2,1950,1968,33,0,10250
+Bronx,City Island,Single Family,815000,845000,2024-08-25,4,2,2100,1956,57,0,9050
+Staten Island,Great Kills,Single Family,645000,669000,2024-03-29,3,1.5,1700,1972,41,0,5800
